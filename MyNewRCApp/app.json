@@ -1,0 +1,12 @@
+{
+  "id": "8d89e746-9f4a-4933-9f1c-438965f7623a",
+  "name": "Hello World App",
+  "nameSlug": "hello-world-app",
+  "version": "1.0.0",
+  "description": "A simple Hello World app for Rocket.Chat",
+  "requiredApiVersion": "^1.19.0",
+  "author": {
+    "name": "Rocket.Chat Developer",
+    "support": "https://github.com/RocketChat/Rocket.Chat.Apps-engine"
+  }
+}
